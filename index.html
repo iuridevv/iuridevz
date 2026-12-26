@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iuri | Diário de código</title>
+  <meta name="description" content="Portfólio e diário de estudos em programação: HTML, CSS, JavaScript e Python.">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Brilho suave no fundo da página -->
+  <div class="brilho-fundo" aria-hidden="true"></div>
+
+  <!-- ===== MENU COM EFEITO DE VIDRO ===== -->
+  <header>
+    <nav class="container">
+      <a href="#inicio" class="logo">iuridevv<span>.</span></a>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#estudos">Estudos</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <button id="botao-tema" type="button" aria-label="Alternar tema">☀️ Claro</button>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- ===== HERO ===== -->
+    <section id="inicio" class="hero">
+      <div class="foto-moldura">
+        <!-- Coloque sua foto em img/foto.png, ao lado deste arquivo -->
+        <img class="foto" src="img/foto.jpeg" alt="Foto de perfil de Iuri">
+      </div>
+      <div class="hero-texto">
+        <span class="selo">🚀 Estudante de Programação</span>
+        <h1 aria-label="Transformando café e curiosidade em código">
+          <span id="digitando" aria-hidden="true">Transformando café e curiosidade em código</span>
+        </h1>
+        <p class="nome">Oi, eu sou <strong>Iuri</strong>. Estou aprendendo desenvolvimento web e Python, um projeto de cada vez.</p>
+        <div class="hero-acoes">
+          <a class="botao" href="#projetos">Ver meus projetos</a>
+          <a class="botao-secundario" href="#contato">Falar comigo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SOBRE ===== -->
+    <section id="sobre" class="sobre revelar">
+      <span class="subtitulo">01. Sobre</span>
+      <h2>Sobre mim</h2>
+      <div class="sobre-card">
+        <p>Estou aprendendo programação e construindo meus primeiros projetos. Cada erro no console me ensina alguma coisa, mesmo que na hora não pareça.</p>
+        <p>Este site é meu diário de evolução: aqui registro o que estudo e o que consigo criar pelo caminho.</p>
+      </div>
+    </section>
+
+    <!-- ===== ESTUDOS ===== -->
+    <section id="estudos" class="revelar">
+      <span class="subtitulo">02. Tecnologias</span>
+      <h2>O que estou aprendendo</h2>
+      <div class="grade">
+        <article class="card">
+          <div class="card-topo">
+            <h3>HTML</h3>
+            <span class="nivel">70%</span>
+          </div>
+          <div class="barra" aria-hidden="true"><span style="--progresso:70%"></span></div>
+          <p>Já monto páginas com títulos, listas, imagens e links semânticos.</p>
+        </article>
+        <article class="card">
+          <div class="card-topo">
+            <h3>CSS</h3>
+            <span class="nivel">55%</span>
+          </div>
+          <div class="barra" aria-hidden="true"><span style="--progresso:55%"></span></div>
+          <p>Já uso cores, Flexbox, Grid e ajustes responsivos para celular.</p>
+        </article>
+        <article class="card">
+          <div class="card-topo">
+            <h3>JavaScript</h3>
+            <span class="nivel">40%</span>
+          </div>
+          <div class="barra" aria-hidden="true"><span style="--progresso:40%"></span></div>
+          <p>Já faço botões responderem a cliques e manipulo elementos da página.</p>
+        </article>
+        <article class="card">
+          <div class="card-topo">
+            <h3>Python</h3>
+            <span class="nivel">30%</span>
+          </div>
+          <div class="barra" aria-hidden="true"><span style="--progresso:30%"></span></div>
+          <p>Já escrevo programas com condições, repetições e funções básicas.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== PROJETOS ===== -->
+    <section id="projetos" class="projetos revelar">
+      <span class="subtitulo">03. Prática</span>
+      <h2>Meus projetos de estudo</h2>
+      <div class="grade grade-projetos">
+        <article class="card">
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <h3>Modelo Loja Zhappa</h3>
+          <p>Interface de loja virtual desenvolvida para praticar layout responsivo e design moderno.</p>
+          <a class="link-projeto" href="https://iuridevv.github.io/zhappa/" target="_blank" rel="noopener">
+            Acessar projeto →
+          </a>
+        </article>
+        <article class="card">
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <h3>Modelo Pack Creator Pro</h3>
+          <p>Página de apresentação com foco em visual atraente e boa experiência de navegação.</p>
+          <a class="link-projeto" href="https://iuridevv.github.io/packcreatorpro/" target="_blank" rel="noopener">
+            Acessar projeto →
+          </a>
+        </article>
+        <article class="card card-atual">
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <h3>Página pessoal</h3>
+          <p>Meu portfólio e diário de estudos para registrar minha evolução em programação.</p>
+          <span class="status-atual">✓ Você já está nela</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section id="contato" class="revelar">
+      <span class="subtitulo">04. Conexões</span>
+      <h2>Contato</h2>
+      <div class="contatos">
+        <a href="https://github.com/iuridevv" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>GitHub
+        </a>
+        <a href="https://linkedin.com/in/seu-usuario" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7v.01M12 17v-6M12 13c0-3 5-3 5 0v4"/></svg>LinkedIn
+        </a>
+        <a href="mailto:iurilevi77@exemplo.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>E-mail
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">Feito por <strong>iuridevv</strong> enquanto aprende • <span id="ano">2026</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
